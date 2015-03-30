@@ -1,6 +1,11 @@
 ### since build 129 ###
 <sup>IDEA 12.1</sup>
 
+### 3.0.3 ###
+<sup>2015-03-30</sup>
+
+  * Project moved from google code to github
+
 ### 3.0.2 ###
 <sup>2015-01-17</sup>
 
