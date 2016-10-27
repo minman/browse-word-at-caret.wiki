@@ -1,6 +1,11 @@
 ### since build 129 ###
 <sup>IDEA 12.1</sup>
 
+### 3.0.4 ###
+<sup>2016-10-27</sup>
+
+  * [#24](../issues/24) Support "CamelHumps" when selecting
+
 ### 3.0.3 ###
 <sup>2015-03-30</sup>
 
