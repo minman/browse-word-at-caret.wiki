@@ -1,3 +1,11 @@
+### since build 242 ###
+<sup>IDEA 2024.2</sup>
+
+### 3.1.0 ###
+<sup>2024-10-11</sup>
+
+  * [#39](../issues/39) Maintenance update, resolve usages of deprecated openapi
+
 ### since build 202 ###
 <sup>IDEA 2020.2</sup>
 
