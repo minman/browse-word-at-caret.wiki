@@ -1,6 +1,11 @@
 ### since build 242 ###
 <sup>IDEA 2024.2</sup>
 
+### 3.1.1 ###
+<sup>2025-02-02</sup>
+
+  * [#40](../issues/40) fixed exception: read access is allowed from inside read-action only
+
 ### 3.1.0 ###
 <sup>2024-10-11</sup>
 
